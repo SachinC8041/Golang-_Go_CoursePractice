@@ -44,6 +44,7 @@ func main() {
 	for i := range 12 {
 		fmt.Println(i * i)
 	}
+<<<<<<< HEAD
 
 	// there is no while loop in golang but we can use for loop as while loop
 	var guessNumber int = 100
@@ -53,4 +54,6 @@ func main() {
 		}
 		guessNumber += 2
 	}
+=======
+>>>>>>> 3b97937df57cd1e3c57068f15f486653ea464c85
 }
